@@ -34,7 +34,7 @@ function App() {
             <div className="about-text">
               <h2>About Me</h2>
               <p>
-                10+ years building software. Currently at IKEA working on cloud infrastructure and CDK migration. Before that: built and shipped a startup. Now the person who makes teams faster, not the hero dev.
+                10+ years building software. Currently working on cloud infrastructure and CDK migration at a large company. Before that: built and shipped a startup. Now the person who makes teams faster, not the hero dev.
               </p>
               <p>
                 Writing on LinkedIn about AI-native engineering — how engineers can stay relevant and work smarter with AI. Playing football when not shipping code.
